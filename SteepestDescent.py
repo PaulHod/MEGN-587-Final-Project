@@ -1,3 +1,10 @@
+"""
+This file contains the gradient_descent function that performs steepest descent
+given an alpha value, function, initial state, axes for each variable, and minimum gradient
+that controls termination
+The function then returns the path the method took in terms of the objective function and variables
+"""
+
 import numpy as np
 import matplotlib.pyplot as plt
 from Grad_Hessian import gradient

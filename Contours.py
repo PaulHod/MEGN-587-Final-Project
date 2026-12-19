@@ -1,3 +1,7 @@
+"""
+This file contains three useful contour functions that were used in this project.
+"""
+
 import numpy as np
 
 def Quadratic(X):

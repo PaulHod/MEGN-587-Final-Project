@@ -1,3 +1,9 @@
+"""
+This file creates the basin of attraction plot for different methods on different contours,
+Alter the Method and Contour variables to be the desired functions, then the resolution,
+alpha value, and other parameters can be changed to alter the graphing.
+"""
+
 import numpy as np
 import matplotlib.pyplot as plt
 

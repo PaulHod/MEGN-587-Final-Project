@@ -1,3 +1,8 @@
+"""
+This test functionw was used to experiment with different graphing and algorithm parameters
+Its current contents are also found in the Basins.py file
+"""
+
 import numpy as np
 import matplotlib.pyplot as plt
 

@@ -1,3 +1,8 @@
+"""
+This file was used to graph different iteration vectors given starting conditions within
+an objective function f
+"""
+
 import numpy as np
 import matplotlib.pyplot as plt
 from Contours import *

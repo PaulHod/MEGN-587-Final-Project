@@ -1,3 +1,8 @@
+"""
+This file contains functions that calculate the gradient and Hessian of a function, given
+the function itself, a current x value, and an array that makes up the space
+"""
+
 import numpy as np
 
 def gradient(f, x, space):

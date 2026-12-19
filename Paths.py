@@ -1,3 +1,8 @@
+"""
+This file was used to graph the paths taken by different iterative methods over different
+objective functions f
+"""
+
 import numpy as np
 import matplotlib.pyplot as plt
 from Contours import *
